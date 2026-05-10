@@ -7,7 +7,7 @@ services:
     env_file:
       - .env
     environment:
-      CAPTURE_INTERVAL_SECONDS: "1200"
+      CAPTURE_INTERVAL_SECONDS: "300"
       CAPTURE_ON_START: "true"
       BRIDGE_HOST: "0.0.0.0"
       BRIDGE_PORT: "8080"

@@ -111,7 +111,7 @@ Script summary:
 Default `docker-compose.yml` settings:
 
 ```yaml
-CAPTURE_INTERVAL_SECONDS: "1200"
+CAPTURE_INTERVAL_SECONDS: "300"
 CAPTURE_ON_START: "true"
 BRIDGE_PORT: "8080"
 LATEST_IMAGE_STEM: "cp4_latest"
@@ -119,7 +119,7 @@ LIVE_IMAGE_STEMS: "cp4_live,latest"
 MJPEG_FRAME_INTERVAL_SECONDS: "0.2"
 ```
 
-`CAPTURE_INTERVAL_SECONDS=1200` means one EZVIZ cloud capture every 20 minutes. The MJPEG endpoint repeats the last local JPEG at 5 FPS without calling EZVIZ again.
+`CAPTURE_INTERVAL_SECONDS=300` means one EZVIZ cloud capture every 5 minutes. The MJPEG endpoint repeats the last local JPEG at 5 FPS without calling EZVIZ again.
 
 Endpoints:
 

@@ -31,7 +31,7 @@ You can find the serial in the EZVIZ mobile app: open the camera, go to settings
 Bridge settings are in `docker-compose.yml`:
 
 ```yaml
-CAPTURE_INTERVAL_SECONDS: "1200"
+CAPTURE_INTERVAL_SECONDS: "300"
 CAPTURE_ON_START: "true"
 BRIDGE_PORT: "8080"
 LATEST_IMAGE_STEM: "cp4_latest"
