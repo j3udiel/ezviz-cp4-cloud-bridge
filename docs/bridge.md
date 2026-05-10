@@ -26,6 +26,8 @@ EZVIZ_DEVICE_SERIAL=
 EZVIZ_DEVICE_CHANNEL=1
 ```
 
+You can find the serial in the EZVIZ mobile app: open the camera, go to settings/properties/device information, and copy the serial number.
+
 Bridge settings are in `docker-compose.yml`:
 
 ```yaml

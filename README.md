@@ -36,6 +36,10 @@ This project uses the normal EZVIZ cloud account path through `pyezvizapi`. It d
 - EZVIZ cloud account with access to the device
 - Device serial in `EZVIZ_DEVICE_SERIAL`
 
+## Finding The Device Serial
+
+Open the EZVIZ mobile app, select the camera/peephole, open its settings/properties page, and copy the device serial shown in the device information section. Use that value as `EZVIZ_DEVICE_SERIAL`.
+
 ## Quick Start
 
 ```bash
