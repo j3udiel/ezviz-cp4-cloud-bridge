@@ -1,0 +1,20 @@
+services:
+  ezviz-cp4-bridge:
+    image: ezviz-cp4-bridge:latest
+    build: .
+    container_name: ezviz-cp4-bridge
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      CAPTURE_INTERVAL_SECONDS: "1200"
+      CAPTURE_ON_START: "true"
+      BRIDGE_HOST: "0.0.0.0"
+      BRIDGE_PORT: "8080"
+      LATEST_IMAGE_STEM: "cp4_latest"
+      LIVE_IMAGE_STEMS: "cp4_live,latest"
+      MJPEG_FRAME_INTERVAL_SECONDS: "0.2"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./output:/app/output
