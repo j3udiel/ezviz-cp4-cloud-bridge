@@ -43,7 +43,7 @@ Open the EZVIZ mobile app, select the camera/peephole, open its settings/propert
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USER/ezviz-cp4-cloud-bridge.git
+git clone https://github.com/j3udiel/ezviz-cp4-cloud-bridge.git
 cd ezviz-cp4-cloud-bridge
 cp .env.example .env
 ```
